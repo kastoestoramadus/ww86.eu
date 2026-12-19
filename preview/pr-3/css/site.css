@@ -93,6 +93,18 @@ p { margin: var(--s2) 0; }
 /* anchors sit side by side with no whitespace, so a flex row is what lets the row wrap on a phone */
 .links { display: flex; flex-wrap: wrap; gap: var(--s1) var(--s3); }
 
+/* the Puls teaser: one video, framed like a card; nothing plays until the visitor presses play */
+.video-section .teaser {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: var(--s4);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 2px 6px rgba(10, 12, 9, 0.35);
+}
+
 .cards { display: grid; gap: var(--s4); grid-template-columns: 1fr; margin-top: var(--s4); }
 @media (min-width: 40rem) { .cards { grid-template-columns: 1fr 1fr; } }
 
